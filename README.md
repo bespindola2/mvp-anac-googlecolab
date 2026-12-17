@@ -3,8 +3,8 @@
 > MVP da disciplina de Análise de Dados e Boas Práticas (MBA PUC-Rio). Análise exploratória e pré-processamento da base **Voo Regular Ativo (VRA) 2025** da ANAC, executados no **Google Colab**, para descrever como os atrasos na partida se distribuem entre companhias aéreas, aeroportos, horários do dia e meses do ano.
 
 **Autor:** Bernardo Spindola Gomes  
-**Notebook no Google Colab:** https://colab.research.google.com/drive/1pfsb4srlgQiiNKkuLKMix1_-SwpbQiP6  
-**Versão:** v1
+**Notebook no Google Colab:** [https://colab.research.google.com/drive/1pfsb4srlgQiiNKkuLKMix1_-SwpbQiP6](https://colab.research.google.com/github/bespindola2/mvp-anac-googlecolab/blob/main/MVP_ANAC_VRA_2025.ipynb)  
+**Versão:** v4
 
 ## Estrutura do repositório
 
