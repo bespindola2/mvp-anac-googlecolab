@@ -4,6 +4,7 @@
 
 **Autor:** Bernardo Spindola Gomes  
 **Notebook no Google Colab:** [https://colab.research.google.com/github/bespindola2/mvp-anac-googlecolab/blob/main/MVP_ANAC_VRA_2025.ipynb)]
+
 **Versão:** v4
 
 ## Estrutura do repositório
