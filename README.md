@@ -300,9 +300,9 @@ Verificações com `assert` confirmam que a visão final só tem voos realizados
 | Hipótese | Resposta | Evidência | Limitação |
 |---|---|---|---|
 | **H1** – a taxa de atraso difere entre companhias e aeroportos | **Sim, com ressalvas.** De 12,9% (GLO) a 42,8% (TAP); entre as três maiores, de 12,9% a 17,8%. Entre aeroportos, de 9,9% (SBRJ) a 24,3% (SBGR) | Figuras 3 e 4; tabelas de D1 e D3 | Sem teste estatístico; companhia e aeroporto se confundem com o tipo de rota |
-| **H2** – o atraso cresce ao longo do dia e é maior na alta temporada | **Em parte.** Cresce ao longo do dia (8,3% às 5h, cerca de 21% no fim da tarde e à noite). Entre os meses, só dezembro se destaca (28,0%); janeiro (16,7%) e julho (16,3%) ficam perto da taxa anual | Figuras 5 e 6; faixas horárias em D3 | Um único ano; sem identificação da aeronave para confirmar o efeito cascata |
+| **H2** – o atraso cresce ao longo do dia e é maior na alta temporada | **Em parte.** Cresce ao longo do dia (8,3% às 5h, cerca de 21% no fim da tarde e à noite). Entre os meses, só dezembro se destaca (28,0%); janeiro (16,7%) e julho (16,3%) ficam perto da taxa anual, mas quando se trata de cancelamentos, as taxas de dezembro (3,98%), janeiro(3,68%) e fevereiro (3,59%) se destacam, apesar de julho (2,71%) continuar sem se destacar, próximo da média do ano (2,82%) | Figuras 1, 5 e 6; faixas horárias em D3 | Um único ano; sem identificação da aeronave para confirmar o efeito cascata |
 
-**Síntese:** em 2025, 17% dos voos regulares partiram com mais de 15 minutos de atraso, com diferenças claras entre companhias, aeroportos e horários. Guarulhos e o período da tarde e da noite concentram as maiores taxas, e dezembro foi o pior mês do ano. A preparação mostrou uma base completa, mas com ausência escrita como texto, formatos de hora irregulares e erros de data, tratados nas decisões D1 a D3.
+**Síntese:** em 2025, 17% dos voos regulares partiram com mais de 15 minutos de atraso, com diferenças claras entre companhias, aeroportos e horários. Guarulhos e o período da tarde e da noite concentram as maiores taxas, e dezembro foi o pior mês do ano em atrasos e cancelamentos. A preparação mostrou uma base completa, mas com ausência escrita como texto, formatos de hora irregulares e erros de data, tratados nas decisões D1 a D3.
 
 **Perguntas em aberto:** o pico de dezembro se repete em outros anos? A taxa mais alta de Guarulhos continua quando se olham só os voos domésticos?
 
@@ -321,7 +321,7 @@ Verificações com `assert` confirmam que a visão final só tem voos realizados
 - Brasil. Decreto nº 8.777, de 11 de maio de 2016. Institui a Política de Dados Abertos do Poder Executivo federal.
 - Documentação das bibliotecas pandas, NumPy, Matplotlib e seaborn.
 
-**Declaração de uso de IA:** usei uma ferramenta de IA generativa (Claude, da Anthropic) como apoio para escrever o código de carregamento, verificação e gráficos, e para rascunhar textos descritivos a partir das saídas do notebook. Revisei o código, reescrevi e validei as interpretações e conclusões com base nos resultados obtidos e me responsabilizo por todo o conteúdo.
+**Declaração de uso de IA:** usei uma ferramenta de IA generativa (Claude, da Anthropic) como apoio para escrever o código de carregamento, verificação e gráficos, e para rascunhar descrições de tratamentos de dados. Revisei o código, interpretei os visuais gerados, escrevi as interpretações e conclusões com base nos resultados obtidos e me responsabilizo por todo o conteúdo.
 
 ---
 
